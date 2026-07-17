@@ -1,7 +1,7 @@
 # 🪓 Lumber Camp
 
 <p align="center">
-  <img src="Media/cover.png" alt="Lumber Camp" width="800"/>
+  <img src="Media/LumberCampLogo.png" alt="Lumber Camp" width="800"/>
 </p>
 
 <p align="center">
@@ -31,7 +31,7 @@ The project was developed as a personal portfolio project to gain hands-on exper
 ## 🎥 Gameplay
 
 <p align="center">
-  <a href="https://youtube.com/shorts/Bfr3FcFnNPU">
+  <a href="https://youtube.com/shorts/9imKVxvhQV4">
     ▶️ Watch Gameplay Video
   </a>
 </p>
